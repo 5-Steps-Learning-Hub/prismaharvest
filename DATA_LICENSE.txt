@@ -1,0 +1,24 @@
+DATA AND BENCHMARK LICENSING NOTICE
+
+1. Software Source Code (src/, tests/, pyproject.toml, examples/*.py):
+   Licensed under the MIT License (see LICENSE).
+
+2. Author-Created Benchmark Specifications, Synthetic Corpora, and Audit Summaries
+   (examples/use_case_1_invariance/invariance_search_spec.json,
+   examples/use_case_1_invariance/prisma_s_summary.json,
+   examples/use_case_1_invariance/duplicates_audit_log.json,
+   examples/use_case_1_invariance/seed_snowball_audit.csv,
+   examples/use_case_2_adversarial_dedup/adversarial_corpus_240.csv,
+   examples/use_case_2_adversarial_dedup/uc2_benchmark_results.json):
+   Released by Alexander Kuznetsov (2026) under the Creative Commons Attribution 4.0
+   International License (CC-BY 4.0; https://creativecommons.org/licenses/by/4.0/).
+
+3. Third-Party Bibliographic Metadata in Live Harvest Snapshots
+   (examples/use_case_1_invariance/raw_records.csv,
+   examples/use_case_1_invariance/deduped_records.csv,
+   examples/use_case_1_invariance/deduped_records.ris):
+   Factual bibliographic metadata harvested from OpenAlex (CC0 1.0), Crossref REST API
+   (CC0 1.0 factual metadata), Europe PMC, U.S. Department of Education IES ERIC
+   (public-domain federal metadata), and arXiv Atom API remain subject to the respective
+   upstream repository metadata terms. Compilation and deduplication audit annotations
+   are shared under CC-BY 4.0.

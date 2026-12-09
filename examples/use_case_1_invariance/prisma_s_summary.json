@@ -1,0 +1,109 @@
+{
+  "prismaharvest_version": "1.0.0",
+  "run_id": "20261209T000235Z_905b7ad8",
+  "status": "completed",
+  "execution_timestamp_utc": "2026-12-09T00:02:35Z",
+  "harvest_and_dedup_seconds": 78.55,
+  "elapsed_seconds": 78.58,
+  "review_title": "Ordinal Measurement Invariance and Penalized Differential Item Functioning in Psychological Assessment",
+  "canonical_boolean_query": "(\"measurement invariance\" OR \"differential item functioning\") AND (\"ordinal\" OR \"polychoric\" OR \"WLSMV\" OR \"graded response\") AND (\"psychometric\" OR \"confirmatory factor analysis\" OR \"scale validation\")",
+  "fuzzy_threshold": 0.92,
+  "max_pages_per_api": 2,
+  "max_forward_snowball_pages": 3,
+  "per_source_breakdown": [
+    {
+      "database": "OpenAlex",
+      "endpoint": "https://api.openalex.org/works",
+      "query_string": "(\"measurement invariance\" OR \"differential item functioning\") AND (\"ordinal\" OR \"polychoric\" OR \"WLSMV\" OR \"graded response\") AND (\"psychometric\" OR \"confirmatory factor analysis\" OR \"scale validation\")",
+      "filters": "publication_year:2016-2026,per-page=100",
+      "total_reported": 15420,
+      "retrieved_raw": 200,
+      "pages_fetched": 2,
+      "stop_reason": "reached_max_pages_per_api(2)"
+    },
+    {
+      "database": "Crossref REST API",
+      "endpoint": "https://api.crossref.org/works",
+      "query_string": "\"measurement invariance\" ordinal polychoric WLSMV psychometric; \"differential item functioning\" ordinal proportional odds psychometric",
+      "subqueries": {
+        "\"measurement invariance\" ordinal polychoric WLSMV psychometric": 100,
+        "\"differential item functioning\" ordinal proportional odds psychometric": 100
+      },
+      "subqueries_total_reported": {
+        "\"measurement invariance\" ordinal polychoric WLSMV psychometric": 405936,
+        "\"differential item functioning\" ordinal proportional odds psychometric": 331477
+      },
+      "filters": "from-pub-date:2016-01-01,until-pub-date:2026-12-31,rows=100_per_subquery",
+      "total_reported": 737413,
+      "total_reported_note": "Sum of Crossref message.total-results across relevance-ranked phrase subqueries (top 100 rows retrieved per subquery).",
+      "retrieved_raw": 200,
+      "pages_fetched": 2,
+      "stop_reason": "top_100_rows_per_subquery_cap"
+    },
+    {
+      "database": "Europe PMC (PubMed/MEDLINE)",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "query_string": "((\"measurement invariance\" OR \"differential item functioning\") AND (\"ordinal\" OR \"polychoric\" OR \"WLSMV\" OR \"graded response\") AND (\"psychometric\" OR \"confirmatory factor analysis\" OR \"scale validation\")) AND (FIRST_PDATE:[2016-01-01 TO 2026-12-31])",
+      "filters": "FIRST_PDATE:[2016-01-01 TO 2026-12-31]",
+      "total_reported": 5063,
+      "retrieved_raw": 200,
+      "pages_fetched": 2,
+      "stop_reason": "reached_max_pages_per_api(2)"
+    },
+    {
+      "database": "IES ERIC",
+      "endpoint": "https://api.ies.ed.gov/eric/",
+      "query_string": "(\"measurement invariance\" OR \"differential item functioning\") AND (\"ordinal\" OR \"polychoric\" OR \"WLSMV\" OR \"graded response\") AND (\"psychometric\" OR \"confirmatory factor analysis\" OR \"scale validation\")",
+      "filters": "client_side_year_filter:publicationdateyear in [2016, 2026]",
+      "total_reported_unfiltered": 22,
+      "total_reported": 22,
+      "fetched_before_year_filter": 22,
+      "retrieved_raw": 12,
+      "pages_fetched": 1,
+      "stop_reason": "exhausted_all_results"
+    },
+    {
+      "database": "arXiv Atom API",
+      "endpoint": "https://export.arxiv.org/api/query",
+      "query_string": "(all:\"measurement invariance\" OR all:\"differential item functioning\") AND (all:\"ordinal\" OR all:\"polychoric\" OR all:\"WLSMV\" OR all:\"graded response\") AND (all:\"psychometric\" OR all:\"confirmatory factor analysis\" OR all:\"scale validation\")",
+      "filters": "client_side_year_filter:published_year in [2016, 2026],max_results=100",
+      "total_reported_unfiltered": 2,
+      "total_reported": 2,
+      "fetched_before_year_filter": 2,
+      "retrieved_raw": 2,
+      "pages_fetched": 1,
+      "stop_reason": "exhausted_all_results"
+    },
+    {
+      "database": "OpenAlex 1-Hop Bidirectional Citation Snowball",
+      "seeds_submitted": 3,
+      "seeds_resolved": 3,
+      "forward_query_filter": "\"ordinal\" AND \"measurement invariance\" AND \"WLSMV\"",
+      "forward_year_window": "2016-2026",
+      "max_forward_snowball_pages": 3,
+      "forward_reported_citing_works": 668,
+      "forward_retrieved_citing_works": 300,
+      "forward_pages_fetched": 3,
+      "forward_stop_reason": "reached_max_forward_snowball_pages(3)",
+      "backward_year_window": "unrestricted (full seed reference lists)",
+      "backward_unique_referenced_ids": 125,
+      "backward_retrieved_works": 125,
+      "backward_unindexed_stub_ids": 0,
+      "backward_unindexed_stub_id_list": [],
+      "backward_failed_chunk_ids_count": 0,
+      "backward_chunk_errors": [],
+      "retrieved_raw": 428
+    }
+  ],
+  "multi_api_raw_total": 614,
+  "multi_api_unique_deduped": 583,
+  "snowball_raw_total": 428,
+  "combined_raw_records": 1042,
+  "duplicates_removed": 87,
+  "duplicates_removed_within_source": 1,
+  "duplicates_removed_cross_source": 86,
+  "unique_records_exported": 955,
+  "sha256_raw_csv": "f1d7c26f59f76e3b70c413a7a759a6b0e19e6a4ad6d3a7c22bfbf5c967970c29",
+  "sha256_deduped_csv": "fbfb60bcf7ae6e27a5f541693d63baf7d1d53f853cc8039b189a8079915dfe7f",
+  "sha256_deduped_ris": "85c86bfd9e0f343e6556bea577904177b5da336574f6815d838f552866c1320a"
+}

@@ -1,0 +1,55 @@
+{
+  "review_title": "Ordinal Measurement Invariance and Penalized Differential Item Functioning in Psychological Assessment",
+  "concept_blocks": {
+    "invariance": [
+      "measurement invariance",
+      "differential item functioning"
+    ],
+    "ordinal_estimation": [
+      "ordinal",
+      "polychoric",
+      "WLSMV",
+      "graded response"
+    ],
+    "psychometrics": [
+      "psychometric",
+      "confirmatory factor analysis",
+      "scale validation"
+    ]
+  },
+  "year_start": 2016,
+  "year_end": 2026,
+  "databases": [
+    "openalex",
+    "crossref",
+    "europe_pmc",
+    "eric",
+    "arxiv"
+  ],
+  "crossref_subqueries": [
+    "\"measurement invariance\" ordinal polychoric WLSMV psychometric",
+    "\"differential item functioning\" ordinal proportional odds psychometric"
+  ],
+  "seed_dois": [
+    {
+      "seed_id": "SEED-01",
+      "label": "Wu & Estabrook (2016) Psychometrika",
+      "doi": "10.1007/s11336-016-9506-0"
+    },
+    {
+      "seed_id": "SEED-02",
+      "label": "Putnick & Bornstein (2016) Dev. Rev.",
+      "doi": "10.1016/j.dr.2016.06.004"
+    },
+    {
+      "seed_id": "SEED-03",
+      "label": "Svetina, Rutkowski, & Rutkowski (2020) SEM",
+      "doi": "10.1080/10705511.2019.1602776"
+    }
+  ],
+  "forward_snowball_filter": "\"ordinal\" AND \"measurement invariance\" AND \"WLSMV\"",
+  "fuzzy_threshold": 0.92,
+  "max_pages_per_api": 2,
+  "polite_mailto": "",
+  "max_forward_snowball_pages": 3
+}

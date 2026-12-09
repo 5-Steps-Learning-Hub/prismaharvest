@@ -1,0 +1,135 @@
+{
+  "corpus_provenance": "Constructed synthetic benchmark corpus of 240 records (130 assigned synthetic test DOIs under Crossref's 10.5555 test prefix [10.5555/synth.uc2.*] and 110 without DOIs, with synthetic record IDs SYNTH_OA_*, SYNTH_EPMC_*, and SYNTH_LOCAL_* in the id column and format-conforming local synthetic ERIC strings ED990101-ED990205 and EJ9990001-EJ9991020).",
+  "corpus_total_records": 240,
+  "records_with_doi": 130,
+  "ground_truth_unique_works": 120,
+  "ground_truth_true_duplicates": 120,
+  "adversarial_high_similarity_pairs": 30,
+  "adversarial_similarity_range_raw": [
+    0.9,
+    0.9953
+  ],
+  "adversarial_similarity_range_normalized": [
+    0.9114,
+    0.9953
+  ],
+  "methods": {
+    "prismaharvest_safeguarded_0.92": {
+      "retained_count": 120,
+      "true_unique_works": 120,
+      "unique_works_preserved": 120,
+      "falsely_merged_distinct_works": 0,
+      "adversarial_pair_collision_rate_pct": 0.0,
+      "true_duplicates_removed": 120,
+      "missed_duplicates": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "prismaharvest_safeguarded_0.88": {
+      "retained_count": 120,
+      "true_unique_works": 120,
+      "unique_works_preserved": 120,
+      "falsely_merged_distinct_works": 0,
+      "adversarial_pair_collision_rate_pct": 0.0,
+      "true_duplicates_removed": 120,
+      "missed_duplicates": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "exact_doi_or_identical_title_only": {
+      "retained_count": 180,
+      "true_unique_works": 120,
+      "unique_works_preserved": 120,
+      "falsely_merged_distinct_works": 0,
+      "adversarial_pair_collision_rate_pct": 0.0,
+      "true_duplicates_removed": 60,
+      "missed_duplicates": 60,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667
+    },
+    "naive_fuzzy_0.92": {
+      "retained_count": 94,
+      "true_unique_works": 120,
+      "unique_works_preserved": 94,
+      "falsely_merged_distinct_works": 26,
+      "adversarial_pair_collision_rate_pct": 86.67,
+      "true_duplicates_removed": 120,
+      "missed_duplicates": 0,
+      "precision": 0.8219,
+      "recall": 1.0,
+      "f1": 0.9022
+    },
+    "naive_fuzzy_0.90": {
+      "retained_count": 90,
+      "true_unique_works": 120,
+      "unique_works_preserved": 90,
+      "falsely_merged_distinct_works": 30,
+      "adversarial_pair_collision_rate_pct": 100.0,
+      "true_duplicates_removed": 120,
+      "missed_duplicates": 0,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8889
+    }
+  },
+  "pairwise_and_permutation_verification": {
+    "prismaharvest_safeguarded_0.92": {
+      "ground_truth_intra_work_pairs": 180,
+      "pairwise_tp": 180,
+      "pairwise_fp": 0,
+      "pairwise_fn": 0,
+      "pairwise_precision": 1.0,
+      "pairwise_recall": 1.0,
+      "pairwise_f1": 1.0,
+      "reverse_order_identical": true,
+      "random_permutations_identical_out_of_20": 20
+    },
+    "prismaharvest_safeguarded_0.88": {
+      "ground_truth_intra_work_pairs": 180,
+      "pairwise_tp": 180,
+      "pairwise_fp": 0,
+      "pairwise_fn": 0,
+      "pairwise_precision": 1.0,
+      "pairwise_recall": 1.0,
+      "pairwise_f1": 1.0,
+      "reverse_order_identical": true,
+      "random_permutations_identical_out_of_20": 20
+    },
+    "exact_doi_or_identical_title_only": {
+      "ground_truth_intra_work_pairs": 180,
+      "pairwise_tp": 60,
+      "pairwise_fp": 0,
+      "pairwise_fn": 120,
+      "pairwise_precision": 1.0,
+      "pairwise_recall": 0.3333,
+      "pairwise_f1": 0.5,
+      "reverse_order_identical": true,
+      "random_permutations_identical_out_of_20": 20
+    },
+    "naive_fuzzy_0.92": {
+      "ground_truth_intra_work_pairs": 180,
+      "pairwise_tp": 180,
+      "pairwise_fp": 26,
+      "pairwise_fn": 0,
+      "pairwise_precision": 0.8738,
+      "pairwise_recall": 1.0,
+      "pairwise_f1": 0.9327,
+      "reverse_order_identical": true,
+      "random_permutations_identical_out_of_20": 20
+    },
+    "naive_fuzzy_0.90": {
+      "ground_truth_intra_work_pairs": 180,
+      "pairwise_tp": 180,
+      "pairwise_fp": 30,
+      "pairwise_fn": 0,
+      "pairwise_precision": 0.8571,
+      "pairwise_recall": 1.0,
+      "pairwise_f1": 0.9231,
+      "reverse_order_identical": true,
+      "random_permutations_identical_out_of_20": 20
+    }
+  }
+}

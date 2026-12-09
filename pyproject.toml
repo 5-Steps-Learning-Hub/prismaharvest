@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prismaharvest"
+version = "1.0.0"
+description = "Zero-dependency Python toolkit for reproducible multi-API PRISMA 2020 & PRISMA-S bibliographic harvesting, citation snowballing, and safeguarded deduplication"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "Alexander Kuznetsov", email = "alex@5steps.edu.sg"}
+]
+keywords = ["PRISMA 2020", "PRISMA-S", "systematic review", "bibliometrics", "citation snowballing", "deduplication"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Information Analysis"
+]
+dependencies = []
+
+[project.scripts]
+prismaharvest = "prismaharvest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

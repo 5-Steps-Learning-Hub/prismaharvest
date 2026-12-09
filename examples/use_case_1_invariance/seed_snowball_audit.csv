@@ -1,0 +1,4 @@
+seed_id,label,doi,http_status,retries_used,error_message,openalex_id,resolved_year,resolved_title,backward_refs_count,total_openalex_citations,forward_filtered_citations
+SEED-01,Wu & Estabrook (2016) Psychometrika,10.1007/s11336-016-9506-0,200,0,,https://openalex.org/W2463350095,2016,Identification of Confirmatory Factor Analysis Models of Different Levels of Invariance for Ordered Categorical Outcomes,36,723,243
+SEED-02,Putnick & Bornstein (2016) Dev. Rev.,10.1016/j.dr.2016.06.004,200,0,,https://openalex.org/W2469775770,2016,Measurement invariance conventions and reporting: The state of the art and future directions for psychological research,68,5513,462
+SEED-03,"Svetina, Rutkowski, & Rutkowski (2020) SEM",10.1080/10705511.2019.1602776,200,0,,https://openalex.org/W2943063719,2019,Multiple-Group Invariance with Categorical Outcomes Using Updated Guidelines: An Illustration Using M plus and the lavaan/semTools Packages,42,520,125

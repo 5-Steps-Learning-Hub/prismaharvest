@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use prismaharvest in your research, please cite it as below."
+title: "prismaharvest: A zero-dependency Python toolkit for multi-API bibliographic harvesting, OpenAlex citation snowballing, and rule-guarded deduplication"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: "MIT"
+# Note: Software source code is licensed under MIT; author-created benchmark data and audit files under examples/ are licensed under CC-BY-4.0 (see DATA_LICENSE.txt).
+authors:
+  - family-names: "Kuznetsov"
+    given-names: "Alexander"
+    orcid: "https://orcid.org/0009-0002-6652-3544"
+    affiliation: "Center for Educational & Psychological Assessment (CEPA), 5 Steps Academy Private Limited, Singapore"
